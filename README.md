@@ -41,6 +41,7 @@ Abre <http://localhost:8000/Home.html> en el navegador. También puedes publicar
 - El inicio de sesión y el registro solo muestran mensajes de demostración; no autentican ni crean usuarios. Por eso, el flujo de compra que exige una sesión no se puede completar desde la interfaz actual.
 - El checkout no procesa pagos: registra una compra local de prueba.
 - La barra de búsqueda está presente, pero no tiene búsqueda implementada.
+- El fallback `img/productos/default-product.jpg` usado si falla una imagen no existe en el repositorio.
 - El contenido del repositorio no corresponde a la descripción de una plataforma de trivias con PHP, MySQL y arquitectura MVC. Si ese era el objetivo del proyecto, faltan esos componentes.
 - No hay suite de pruebas, configuración de build ni backend incluidos.
 
